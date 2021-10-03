@@ -14,3 +14,9 @@ When switching Choosenim will prompt you whether you want it to override the ins
 ```
 
 Just answer `n` to keep your Nimble installation.
+
+## tar on windows fails to extract symlink out of archive
+
+intl.cpl > Administrative > Change system locale
+
+☑ Beta: Use Unicode UTF-8 for worldwide language support
